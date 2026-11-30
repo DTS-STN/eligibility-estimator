@@ -475,7 +475,7 @@ export const Estimation: React.VFC<{
 
           if (resToShow && benefit.entitlement.result > 0) {
             return (
-              <p>
+              <p key={benefit.benefitKey + index}>
                 {language == 'en'
                   ? `This estimate is based on ${resToShow} years of Canadian residence.`
                   : `Cette estimation est basée sur ${resToShow} années de résidence canadienne.`}
