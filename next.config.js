@@ -4,7 +4,7 @@ module.exports = {
     defaultLocale: 'default',
   },
   reactStrictMode: true,
-  outputStandalone: true,
+  output: 'standalone',
   //
   async headers() {
     return [
