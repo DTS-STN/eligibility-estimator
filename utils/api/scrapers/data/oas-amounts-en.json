@@ -1,74 +1,97 @@
 {
- "lastupdatedYear": "2025",
- "lastupdatedQuarter": "October to December 2026",
- "renewalYearGIS": "2026",
- "oas": {
-   "average": "762.50",
-   "average75": "838.75",
-   "maximum": "152,062",
-   "maximum75": "157,923",
-   "clawback": "93,454"
- },
- "gis": {
-   "single-amount": "1,138.90",
-   "single-limit": "23,112",
-   "spouse-oas-amount": "685.56",
-   "spouse-oas-limit": "30,528",
-   "spouse-no-oas-amount": "1,138.90",
-   "spouse-no-oas-limit": "55,392",
-   "spouse-allowance-amount": "685.56",
-   "spouse-allowance-limit": "42,768"
- },
- "allowance": {
-   "spouse-gis-amount": "1,448.06",
-   "spouse-gis-limit": "42,768",
-   "survivor-amount": "1,726.18",
-   "survivor-limit": "31,152"
- },
- "topup": {
-   "single": " 176.41 ",
-   "married": " 49.99 "
- },
- "delay": {
-   "oas66": " 817.40 ",
-   "oas67": " 872.30 ",
-   "oas68": " 927.20 ",
-   "oas69": " 982.10 ",
-   "oas70": " 1,037.00 "
- },
- "calculated": {
-   "lastupdatedYearPlus1": "2026",
-   "lastupdatedYearPlus2": "2027",
-   "lastupdatedYearPlus3": "2028",
-   "lastupdatedYearPlus4": "2029"
- },
- "recovery": {
-   "lastrecoveryYear": "2024",
-   "lastrecoveryYearPlus1": "2025",
-   "lastrecoveryYearPlus2": "2026",
-   "lastrecoveryYearPlus3": "2027",
-   "lastrecoveryYearPlus4": "2028",
-   "clawbackFirstLine": "90,997",
-   "clawbackSecondLine": "93,454",
-   "clawbackThirdLine": "95,323",
-   "maximumFirstLine": "148,451",
-   "maximumSecondLine": "152,062",
-   "maximumThirdLine": "155,320",
-   "maximum75FirstLine": "154,196",
-   "maximum75SecondLine": "157,923",
-   "maximum75ThirdLine": "161,320"
- },
- "exampleRecovery": {
-   "income": "100,000",
-   "difference": "6,546",
-   "repayment": "981.90"
- },
- "exampleRepayment": {
-   "income": "100,000",
-   "difference": "6,546",
-   "repayment": "981.90",
-   "repaymentMonthly": "82",
-   "lastupdatedYearPlus1": "2026",
-   "lastupdatedYearPlus2": "2027"
- }
+  "lastupdatedYear": "2025",
+  "lastupdatedQuarter": "January to March 2027",
+  "renewalYearGIS": "2026",
+  "oas": {
+    "average": "765.55",
+    "average75": "842.11",
+    "maximum": "152,062",
+    "maximum75": "157,923",
+    "clawback": "93,454"
+  },
+  "gis": {
+    "single-amount": "1,143.46",
+    "single-limit": "23,208",
+    "spouse-oas-amount": "688.30",
+    "spouse-oas-limit": "30,672",
+    "spouse-no-oas-amount": "1,143.46",
+    "spouse-no-oas-limit": "55,632",
+    "spouse-allowance-amount": "688.30",
+    "spouse-allowance-limit": "42,960"
+  },
+  "allowance": {
+    "spouse-gis-amount": "1,453.85",
+    "spouse-gis-limit": "42,960",
+    "survivor-amount": "1,733.09",
+    "survivor-limit": "31,272"
+  },
+  "topup": {
+    "single": " 177.12 ",
+    "married": " 50.19 "
+  },
+  "delay": {
+    "oas66": " 820.67 ",
+    "oas67": " 875.79 ",
+    "oas68": " 930.91 ",
+    "oas69": " 986.03 ",
+    "oas70": " 1,041.15 "
+  },
+  "calculated": {
+    "lastupdatedYearPlus1": "2026",
+    "lastupdatedYearPlus2": "2027",
+    "lastupdatedYearPlus3": "2028",
+    "lastupdatedYearPlus4": "2029"
+  },
+  "recovery": {
+    "lastrecoveryYear": "2025",
+    "lastrecoveryYearPlus1": "2026",
+    "lastrecoveryYearPlus2": "2027",
+    "lastrecoveryYearPlus3": "2028",
+    "lastrecoveryYearPlus4": "2029",
+    "clawbackFirstLine": "93,454",
+    "clawbackSecondLine": "95,323",
+    "clawbackThirdLine": "97,801",
+    "maximumFirstLine": "152,062",
+    "maximumSecondLine": "155,320",
+    "maximumThirdLine": "159,045",
+    "maximum75FirstLine": "157,923",
+    "maximum75SecondLine": "161,320",
+    "maximum75ThirdLine": "165,170"
+  },
+  "exampleRecovery": {
+    "income": "100,000",
+    "difference": "6,546",
+    "repayment": "981.90"
+  },
+  "exampleRepayment": {
+    "income": "100,000",
+    "difference": "6,546",
+    "repayment": "981.90",
+    "repaymentMonthly": "82",
+    "lastupdatedYearPlus1": "2026",
+    "lastupdatedYearPlus2": "2027"
+  },
+  "cpi": {
+    "previousPeriod": "May, June and July 2026",
+    "previousMonth1": "May 2026",
+    "previousValue1": "169.6",
+    "previousMonth2": "June 2026",
+    "previousValue2": "169.0",
+    "previousMonth3": "July 2026",
+    "previousValue3": "169.9",
+    "previousAverage": "169.5",
+    "latestPeriod": "August, September and October 2026",
+    "latestMonth1": "August 2026",
+    "latestValue1": "169.8",
+    "latestMonth2": "September 2026",
+    "latestValue2": "170.0",
+    "latestMonth3": "October 2026",
+    "latestValue3": "170.4",
+    "latestAverage": "170.1",
+    "quarterlyRateIncrease": "0.4",
+    "yearlyRateIncrease": "3.1",
+    "quarterFirstMonth": "January",
+    "quarterCurrentYear": "2027",
+    "quarterPreviousYear": "2026"
+  }
 }
